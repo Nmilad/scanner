@@ -1,0 +1,15 @@
+{
+  "name": "scaner-memecoin-scanner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Serverless foundation for a Solana memecoin discovery and screening service.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^48.0.0"
+  }
+}
